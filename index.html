@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-itunes-app" content="app-id=6803439515">
     <title>HomeHeart 家心 — Private Family AI</title>
     <meta name="description" content="HomeHeart is not a cold tool; it is a living vessel carrying family love, memory, and emotional connection across generations. 100% On-Device AI.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -116,7 +117,7 @@
             font-size: 14px;
             font-weight: 600;
             cursor: pointer;
-            outline: none;
+            outline: revert;
             transition: border-color 0.2s, background 0.2s;
         }
 
@@ -322,6 +323,11 @@
             .nav-content { flex-direction: column; gap: 16px; }
             .nav-right { flex-direction: column; gap: 12px; }
         }
+            .visually-hidden:where(:not(:focus-within, :active)) { position:absolute!important; clip-path:inset(50%)!important; overflow:hidden!important; width:1px!important; height:1px!important; margin:-1px!important; padding:0!important; border:0!important; white-space:nowrap!important; }
+        :where(a:any-link, button, select):focus-visible { outline: 3px solid var(--accent-warm); outline-offset: 3px; }
+        .nav-store-btn { padding: 7px 14px; border-radius: 999px; background: var(--accent-warm); color: #fff!important; font-weight: 700; font-size: 13px; text-decoration: none; white-space: nowrap; }
+        .nav-store-btn:hover { opacity: 0.92; }
+        .tier-cta { display: inline-block; margin-top: 18px; padding: 10px 18px; border-radius: 10px; background: var(--accent-warm); color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; }
     </style>
 </head>
 <body>
@@ -339,9 +345,11 @@
                     <a href="#pricing" id="nav_pricing">方案定價</a>
                     <a href="privacy.html" id="nav_privacy">隱私權政策</a>
                     <a href="mailto:howly7777777@gmail.com" id="nav_support">技術支援</a>
+                    <a href="https://apps.apple.com/app/id6803439515" target="_blank" rel="noopener noreferrer" class="nav-store-btn" id="nav_download">App Store</a>
                 </div>
                 <div class="lang-select-wrapper">
-                    <select id="languageSelect" class="lang-select" onchange="changeLanguage(this.value)">
+                    <label for="languageSelect" class="visually-hidden">Language</label>
+                    <select id="languageSelect" name="lang" class="lang-select">
                         <option value="zh-Hant">繁體中文</option>
                         <option value="en">English</option>
                         <option value="zh-Hans">简体中文</option>
@@ -357,14 +365,15 @@
         </div>
     </nav>
 
+    <main id="main-content">
     <!-- Hero Section -->
     <section class="hero">
         <div class="container">
             <div class="badge" id="hero_badge">🔒 100% 機端 AI • 零雲端 • 零數據追蹤</div>
             <h1 id="hero_title">不是冰冷的工具<br>是一份承載家庭三代情感的溫度</h1>
             <p id="hero_desc">科技不該讓我們與家人漸行漸遠。《HomeHeart 家心》專為注重隱私的家庭打造，整合親情溫度計、語氣修飾、口述歷史與長輩守護，一次買斷支援 Apple 家人共享。</p>
-            <a href="mailto:howly7777777@gmail.com?subject=HomeHeart%20Inquiry" class="cta-btn" id="hero_cta">
-                <span id="hero_cta_text">🍎 App Store 下載（即將上架）</span>
+            <a href="https://apps.apple.com/app/id6803439515" target="_blank" rel="noopener noreferrer" class="cta-btn" id="hero_cta">
+                <span id="hero_cta_text">App Store 立即下載</span>
             </a>
         </div>
     </section>
@@ -416,7 +425,7 @@
                 <!-- Personal Tier -->
                 <div class="price-card">
                     <h3 id="tier1_name">個人終身通行證</h3>
-                    <div class="price-amount" id="tier1_price">$14.99</div>
+                    <div class="price-amount" id="tier1_price" style="font-size:22px;">於 App Store 查看即時價格</div>
                     <div class="price-sub" id="tier1_sub">一次付清 • 個人單一裝置</div>
                     <ul class="feature-list">
                         <li id="tier1_f1">✅ 溫柔語氣修飾器 (NVC)</li>
@@ -430,8 +439,8 @@
                 <div class="price-card featured">
                     <div class="featured-tag" id="tier2_badge">⭐ 最佳價值 • 家人共享</div>
                     <h3 id="tier2_name">家庭旗艦終身通行證</h3>
-                    <div class="price-amount" id="tier2_price">$29.99</div>
-                    <div class="price-sub" id="tier2_sub">一次付清 • 全家 6 人永久使用（平均每人只需 $4.99）</div>
+                    <div class="price-amount" id="tier2_price" style="font-size:22px;">於 App Store 查看即時價格</div>
+                    <div class="price-sub" id="tier2_sub">一次買斷 • 全家 6 人透過 Apple 家人共享永久使用</div>
                     <ul class="feature-list">
                         <li id="tier2_f1">✅ <strong>支援 Apple 家人共享（全家 6 人終身使用）</strong></li>
                         <li id="tier2_f2">✅ <strong>長輩極簡守護模式 & 本機 AI 語音助理</strong></li>
@@ -445,10 +454,13 @@
         </div>
     </section>
 
+    </main>
     <!-- Footer -->
     <footer>
         <div class="container">
             <div class="footer-links">
+                <a href="https://apps.apple.com/app/id6803439515" target="_blank" rel="noopener noreferrer" id="footer_store">App Store</a>
+                <span>•</span>
                 <a href="privacy.html" id="footer_privacy">隱私權政策 (Privacy Policy)</a>
                 <span>•</span>
                 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" id="footer_eula">標準使用者合約 (EULA)</a>
@@ -469,10 +481,10 @@
                 pricing: "方案定價",
                 privacy: "隱私權政策",
                 support: "技術支援",
-                heroBadge: "🔒 100% 機端 AI • 零雲端 • 零數據追蹤",
+                heroBadge: "🔒 HomeHeart 4.0 • 100% 機端 AI ＋ 選配私人區網 Hub • 零雲端",
                 heroTitle: "不是冰冷的工具<br>是一份承載家庭三代情感的溫度",
                 heroDesc: "科技不該讓我們與家人漸行漸遠。《HomeHeart 家心》專為注重隱私的家庭打造，整合親情溫度計、語氣修飾、口述歷史與長輩守護，一次買斷支援 Apple 家人共享。",
-                heroCta: "🍎 App Store 下載（即將上架）",
+                heroCta: "前往 App Store 下載 HomeHeart 4.0",
                 feat1Title: "親情橋樑 (Bond)",
                 feat1Desc: "<strong>關係溫度計與非暴力溝通</strong>：主動提醒您聯絡家人，並在情緒激動時自動修飾語氣，提供溫和開場替代句。",
                 feat2Title: "生命記錄 (Vault)",
@@ -489,7 +501,7 @@
                 priceHeading: "一次買斷，守護全家三代",
                 priceSubheading: "反對在家庭情感上收取月租費。1 人購買，最多 6 位家人共享。",
                 tier1Name: "個人終身通行證",
-                tier1Price: "$14.99",
+                tier1Price: "於 App Store 查看即時價格",
                 tier1Sub: "一次付清 • 個人單一裝置",
                 tier1F1: "✅ 溫柔語氣修飾器 (NVC)",
                 tier1F2: "✅ CBT 心靈空間與每週趨勢分析",
@@ -497,8 +509,8 @@
                 tier1F4: "❌ 不支援長輩模式與傳家故事書匯出",
                 tier2Badge: "⭐ 最佳價值 • 家人共享",
                 tier2Name: "家庭旗艦終身通行證",
-                tier2Price: "$29.99",
-                tier2Sub: "一次付清 • 全家 6 人永久使用（平均每人只需 $4.99）",
+                tier2Price: "於 App Store 查看即時價格",
+                tier2Sub: "一次買斷 • 全家 6 人透過 Apple 家人共享永久使用",
                 tier2F1: "✅ <strong>支援 Apple 家人共享（全家 6 人終身使用）</strong>",
                 tier2F2: "✅ <strong>長輩極簡守護模式 & 本機 AI 語音助理</strong>",
                 tier2F3: "✅ <strong>100% 機端三維 AI 防詐警示盾 & 晨間安心報平安</strong>",
@@ -517,10 +529,10 @@
                 pricing: "Pricing",
                 privacy: "Privacy Policy",
                 support: "Support",
-                heroBadge: "🔒 100% On-Device AI • Zero Cloud • Zero Tracking",
+                heroBadge: "🔒 HomeHeart 4.0 • 100% On-Device AI + Optional Private LAN Hub • Zero Cloud",
                 heroTitle: "Not Just a Tool<br>A Living Vessel for Family Love",
                 heroDesc: "Technology shouldn't pull families apart. HomeHeart is an on-device family companion integrating relationship pulse, gentle tone moderation, oral history preservation, and senior care. Buy once, own forever with Apple Family Sharing.",
-                heroCta: "🍎 Download on App Store (Coming Soon)",
+                heroCta: "Download HomeHeart 4.0 on the App Store",
                 feat1Title: "Family Bond",
                 feat1Desc: "<strong>Relationship Pulse & NVC Moderation</strong>: Gently reminds you to reach out and suggests compassionate, de-escalating alternatives in real-time.",
                 feat2Title: "Life Vault",
@@ -537,7 +549,7 @@
                 priceHeading: "Buy Once, Own Forever for 3 Generations",
                 priceSubheading: "We believe family emotional connection should never have a monthly bill. 1 purchase covers up to 6 family members.",
                 tier1Name: "Personal Lifetime Pass",
-                tier1Price: "$14.99",
+                tier1Price: "View Live Price in App Store",
                 tier1Sub: "One-time purchase • Single user",
                 tier1F1: "✅ Gentle Tone Moderator (NVC)",
                 tier1F2: "✅ CBT Mindful Mirror & Weekly Analytics",
@@ -545,8 +557,8 @@
                 tier1F4: "❌ No Senior Mode or Vault Storybook Export",
                 tier2Badge: "⭐ BEST VALUE • FAMILY SHARING",
                 tier2Name: "Family Lifetime Pass",
-                tier2Price: "$29.99",
-                tier2Sub: "One-time purchase • 6 family members forever (Only $4.99 / person)",
+                tier2Price: "View Live Price in App Store",
+                tier2Sub: "One-time purchase • Up to 6 family members forever via Apple Family Sharing",
                 tier2F1: "✅ <strong>Apple Family Sharing enabled (Up to 6 members)</strong>",
                 tier2F2: "✅ <strong>Senior Companion Mode & AI Voice Assistant</strong>",
                 tier2F3: "✅ <strong>100% On-Device Tri-Shield Anti-Scam & Morning Check-In</strong>",
@@ -565,10 +577,10 @@
                 pricing: "方案定价",
                 privacy: "隐私权政策",
                 support: "技术支持",
-                heroBadge: "🔒 100% 本地端 AI • 零云端 • 零数据追踪",
+                heroBadge: "🔒 HomeHeart 4.0 • 100% 本机 AI ＋ 选配私人局域网 Hub • 零云端",
                 heroTitle: "不是冰冷的工具<br>是一份承载家庭三代情感的温度",
                 heroDesc: "科技不该疏远亲情。HomeHeart 专为注重隐私的家庭打造，整合亲情温度计、语气修饰、口述历史与长辈守护，买断制支持 Apple 家人共享。",
-                heroCta: "🍎 App Store 下载（即将上架）",
+                heroCta: "前往 App Store 下载 HomeHeart 4.0",
                 feat1Title: "亲情桥梁 (Bond)",
                 feat1Desc: "<strong>关系温度计与非暴力沟通</strong>：温馨提醒联络家人，在情绪激动时即时建议更温和的表达方式。",
                 feat2Title: "生命记录 (Vault)",
@@ -585,7 +597,7 @@
                 priceHeading: "一次买断，守护全家三代",
                 priceSubheading: "反对在家庭情感上收取月租费。1 人购买，最多 6 位家人共享。",
                 tier1Name: "个人终身通行证",
-                tier1Price: "$14.99",
+                tier1Price: "在 App Store 查看实时价格",
                 tier1Sub: "一次付清 • 个人单部设备",
                 tier1F1: "✅ 温柔语气修饰器 (NVC)",
                 tier1F2: "✅ CBT 心灵空间与每周趋势分析",
@@ -593,8 +605,8 @@
                 tier1F4: "❌ 不支持长辈模式与传家故事书导出",
                 tier2Badge: "⭐ 最佳价值 • 家人共享",
                 tier2Name: "家庭旗舰终身通行证",
-                tier2Price: "$29.99",
-                tier2Sub: "一次付清 • 全家 6 人永久使用（平均每人只需 $4.99）",
+                tier2Price: "在 App Store 查看实时价格",
+                tier2Sub: "一次买断 • 全家 6 人通过 Apple 家人共享永久使用",
                 tier2F1: "✅ <strong>支持 Apple 家人共享（全家 6 人终身使用）</strong>",
                 tier2F2: "✅ <strong>长辈极简守护模式 & 本地 AI 语音助理</strong>",
                 tier2F3: "✅ <strong>100% 本地端三维 AI 防诈警示盾 & 晨间安心报平安</strong>",
@@ -613,10 +625,10 @@
                 pricing: "料金プラン",
                 privacy: "プライバシーポリシー",
                 support: "サポート",
-                heroBadge: "🔒 100% デバイス内AI • クラウド不使用 • トラッキングなし",
+                heroBadge: "🔒 HomeHeart 4.0 • 100% 端末内 AI ＋ 任意プライベート LAN Hub • クラウド不使用",
                 heroTitle: "単なる道具ではなく<br>家族の温もりを紡ぐ場所",
                 heroDesc: "忙しい毎日に、家族への温かい想いを。HomeHeartは冷たい管理ツールではなく、三世代の絆と記憶を大切に残すプライベートな家族のOSです。買い切り型・ファミリー共有対応。",
-                heroCta: "🍎 App Store でダウンロード（近日公開）",
+                heroCta: "App Store で HomeHeart 4.0 をダウンロード",
                 feat1Title: "絆の対話 (Bond)",
                 feat1Desc: "<strong>つながりの温度計＆やさしい言葉遣いチェッカー</strong>：連絡頻度をリマインドし、感情的な言葉遣いを和らげる表現を提案。",
                 feat2Title: "思い出の保管庫 (Vault)",
@@ -633,7 +645,7 @@
                 priceHeading: "一度の購入で、三世代ずっと安心",
                 priceSubheading: "家族の絆に月額課金は不要です。1つの購入で最大6人まで共有可能。",
                 tier1Name: "パーソナル・ライフタイムパス",
-                tier1Price: "$14.99",
+                tier1Price: "App Store で最新価格を見る",
                 tier1Sub: "一回のお支払い • 単一デバイス向け",
                 tier1F1: "✅ やさしい言葉遣いチェッカー (NVC)",
                 tier1F2: "✅ CBT心の鏡＆週間インサイト分析",
@@ -641,8 +653,8 @@
                 tier1F4: "❌ シニアモード・家族史書き出し非対応",
                 tier2Badge: "⭐ 一番人気 • ファミリー共有",
                 tier2Name: "ファミリー・ライフタイムパス",
-                tier2Price: "$29.99",
-                tier2Sub: "一回のお支払い • 家族6人まで永久利用（1人あたり約 $4.99）",
+                tier2Price: "App Store で最新価格を見る",
+                tier2Sub: "買い切り • Apple ファミリー共有で最大 6 人まで永久利用",
                 tier2F1: "✅ <strong>Apple ファミリー共有対応（最大6人まで利用可能）</strong>",
                 tier2F2: "✅ <strong>シニア見守りモード＆AI音声アシスタント</strong>",
                 tier2F3: "✅ <strong>100% 完全オフライン三次元詐欺検知シールド＆朝の安否確認</strong>",
@@ -661,10 +673,10 @@
                 pricing: "요금 안내",
                 privacy: "개인정보 처리방침",
                 support: "고객 지원",
-                heroBadge: "🔒 100% 온디바이스 AI • 클라우드 제로 • 개인정보 보호",
+                heroBadge: "🔒 HomeHeart 4.0 • 100% 온디바이스 AI + 선택형 개인 LAN Hub • 클라우드 제로",
                 heroTitle: "단순한 도구가 아닌<br>가족의 사랑을 담는 공간",
                 heroDesc: "기술은 가족을 더 가깝게 만들어야 합니다. HomeHeart는 100% 온디바이스 AI로 가족 관계 온도계, 대화 코칭, 구술 역사 자서전, 어르신 돌봄을 제공합니다. 평생 소장형, 가족 공유 지원.",
-                heroCta: "🍎 App Store 다운로드 (출시 예정)",
+                heroCta: "App Store에서 HomeHeart 4.0 다운로드",
                 feat1Title: "가족 유대 (Bond)",
                 feat1Desc: "<strong>관계 온도계 & 비폭력 대화 코칭</strong>: 안부 연락 주기를 챙겨주고, 감정이 앞설 때 부드러운 대화법을 제안합니다.",
                 feat2Title: "인생 기록소 (Vault)",
@@ -681,7 +693,7 @@
                 priceHeading: "한 번의 결제로, 3대가 함께하는 평생 소장",
                 priceSubheading: "가족의 사랑에는 매월 구독료가 필요 없습니다. 1인 구매로 최대 6인 가족 공유.",
                 tier1Name: "개인 평생 소장권",
-                tier1Price: "$14.99",
+                tier1Price: "App Store에서 실시간 가격 보기",
                 tier1Sub: "1회 결제 • 개인 단일 기기",
                 tier1F1: "✅ 따뜻한 말투 도우미 (NVC)",
                 tier1F2: "✅ CBT 마음 일기 및 주간 감정 분석",
@@ -689,8 +701,8 @@
                 tier1F4: "❌ 어르신 모드 및 가족 자서전 내보내기 미지원",
                 tier2Badge: "⭐ 베스트 가치 • 가족 공유",
                 tier2Name: "가족 플래티넘 평생 소장권",
-                tier2Price: "$29.99",
-                tier2Sub: "1회 결제 • 온 가족 6명 평생 이용 (1인당 약 $4.99)",
+                tier2Price: "App Store에서 실시간 가격 보기",
+                tier2Sub: "1회 구매 • Apple 가족 공유로 최대 6명 평생 이용",
                 tier2F1: "✅ <strong>Apple 가족 공유 지원 (최대 6인 평생 무료 이용)</strong>",
                 tier2F2: "✅ <strong>어르신 맞춤 돌봄 모드 & AI 음성 비서</strong>",
                 tier2F3: "✅ <strong>100% 온디바이스 트리플 피싱 안심 쉴드 & 아침 안부 확인</strong>",
@@ -709,10 +721,10 @@
                 pricing: "Preise",
                 privacy: "Datenschutz",
                 support: "Support",
-                heroBadge: "🔒 100% Auf dem Gerät • Keine Cloud • Kein Tracking",
+                heroBadge: "🔒 HomeHeart 4.0 • 100 % lokal + optionaler privater LAN-Hub • Keine Cloud",
                 heroTitle: "Nicht nur ein Werkzeug<br>Ein lebendiges Gefäß für Familienliebe",
                 heroDesc: "Technologie sollte Familien näher zusammenbringen. HomeHeart ist ein privater Familienbegleiter mit Beziehungspuls, einfühlsamem Tonfall-Assistenten, Zeitgeschichte-Archiv und Seniorenschutz. Einmal kaufen, für immer besitzen mit Apple Familienfreigabe.",
-                heroCta: "🍎 Im App Store laden (Demnächst)",
+                heroCta: "HomeHeart 4.0 im App Store laden",
                 feat1Title: "Familienbande (Bond)",
                 feat1Desc: "<strong>Beziehungspuls & GFK-Moderation</strong>: Erinnert sanft an den Kontakt und schlägt in Echtzeit deeskalierende, einfühlsame Formulierungen vor.",
                 feat2Title: "Lebensarchiv (Vault)",
@@ -729,7 +741,7 @@
                 priceHeading: "Einmal erwerben, für 3 Generationen besitzen",
                 priceSubheading: "Wir glauben, dass familiäre Zuneigung keine monatliche Rechnung haben sollte. 1 Kauf gilt für bis zu 6 Familienmitglieder.",
                 tier1Name: "Persönlicher Lebenszeit-Pass",
-                tier1Price: "14,99 €",
+                tier1Price: "Aktuellen Preis im App Store ansehen",
                 tier1Sub: "Einmaliger Kauf • Einzelner Nutzer",
                 tier1F1: "✅ Sanfter Tonfall-Assistent (GFK)",
                 tier1F2: "✅ KVT Achtsamer Spiegel & wöchentliche Berichte",
@@ -737,8 +749,8 @@
                 tier1F4: "❌ Kein Seniorenmodus & kein Buch-Export",
                 tier2Badge: "⭐ BESTER WERT • FAMILIENFREIGABE",
                 tier2Name: "Familien-Lebenszeit-Pass",
-                tier2Price: "29,99 €",
-                tier2Sub: "Einmaliger Kauf • 6 Familienmitglieder für immer (Nur ~4,99 € / Person)",
+                tier2Price: "Aktuellen Preis im App Store ansehen",
+                tier2Sub: "Einmalkauf • Bis zu 6 Familienmitglieder dauerhaft per Familienfreigabe",
                 tier2F1: "✅ <strong>Apple Familienfreigabe aktiviert (Bis zu 6 Mitglieder)</strong>",
                 tier2F2: "✅ <strong>Seniorenbegleiter-Modus & KI-Sprachassistent</strong>",
                 tier2F3: "✅ <strong>100% geräteinterner Tri-Shield Anti-Betrug & Check-in</strong>",
@@ -757,10 +769,10 @@
                 pricing: "Tarifs",
                 privacy: "Confidentialité",
                 support: "Assistance",
-                heroBadge: "🔒 100% Sur l'appareil • Zéro Cloud • Zéro Traçage",
+                heroBadge: "🔒 HomeHeart 4.0 • 100 % local + Hub LAN privé optionnel • Zéro Cloud",
                 heroTitle: "Bien plus qu'un outil<br>Un écrin vivant pour l'amour familial",
                 heroDesc: "La technologie ne devrait pas éloigner les familles. HomeHeart est un compagnon privé alliant pouls relationnel, modération bienveillante, recueil d'histoires de vie et protection des aînés. Achat unique, partage familial Apple inclus.",
-                heroCta: "🍎 Télécharger sur l'App Store (Bientôt disponible)",
+                heroCta: "Télécharger HomeHeart 4.0 sur l'App Store",
                 feat1Title: "Lien Familial (Bond)",
                 feat1Desc: "<strong>Pouls Relationnel & CNV</strong> : Rappels chaleureux de prise de contact et suggestions immédiates de formulations douces et empathiques.",
                 feat2Title: "Coffre de Vie (Vault)",
@@ -777,7 +789,7 @@
                 priceHeading: "Achetez une fois, profitez-en sur 3 générations",
                 priceSubheading: "L'affection familiale ne devrait jamais faire l'objet d'un abonnement mensuel. 1 licence pour jusqu'à 6 membres de la famille.",
                 tier1Name: "Pass Individuel à Vie",
-                tier1Price: "14,99 €",
+                tier1Price: "Voir le tarif en direct sur l'App Store",
                 tier1Sub: "Paiement unique • 1 seul utilisateur",
                 tier1F1: "✅ Modérateur de Ton Bienveillant (CNV)",
                 tier1F2: "✅ Miroir Intérieur TCC & Analyses Hebdomadaires",
@@ -785,8 +797,8 @@
                 tier1F4: "❌ Sans mode aînés ni export de livre d'histoire",
                 tier2Badge: "⭐ MEILLEURE VALEUR • PARTAGE FAMILIAL",
                 tier2Name: "Pass Famille à Vie",
-                tier2Price: "29,99 €",
-                tier2Sub: "Paiement unique • 6 membres de la famille à vie (~4,99 € / pers.)",
+                tier2Price: "Voir le tarif en direct sur l'App Store",
+                tier2Sub: "Achat unique • Jusqu'à 6 membres à vie via le Partage familial Apple",
                 tier2F1: "✅ <strong>Partage familial Apple activé (Jusqu'à 6 membres)</strong>",
                 tier2F2: "✅ <strong>Mode Compagnon Aînés & Assistant Vocal IA</strong>",
                 tier2F3: "✅ <strong>Bouclier Tri-Shield Anti-Fraude & Point Sécurité Matin</strong>",
@@ -805,10 +817,10 @@
                 pricing: "Precios",
                 privacy: "Privacidad",
                 support: "Soporte",
-                heroBadge: "🔒 100% En el dispositivo • Cero Nube • Cero Rastreo",
+                heroBadge: "🔒 HomeHeart 4.0 • 100 % local + Hub LAN privado opcional • Cero Nube",
                 heroTitle: "Más que una herramienta<br>Un hogar vivo para el amor familiar",
                 heroDesc: "La tecnología no debería distanciar a las familias. HomeHeart es un compañero privado que integra pulso relacional, moderación compasiva de tono, memoria oral y cuidado de adultos mayores. Compra única con Compartir en Familia de Apple.",
-                heroCta: "🍎 Descargar en App Store (Próximamente)",
+                heroCta: "Descargar HomeHeart 4.0 en el App Store",
                 feat1Title: "Vínculo Familiar (Bond)",
                 feat1Desc: "<strong>Pulso Relacional y CNV</strong>: Recordatorios cálidos para mantenerse en contacto y sugerencias de respuestas empáticas y sin conflicto en tiempo real.",
                 feat2Title: "Cofre de Vida (Vault)",
@@ -825,7 +837,7 @@
                 priceHeading: "Compra una vez, disfrútalo por 3 generaciones",
                 priceSubheading: "Creemos que el afecto familiar no debe tener cuota mensual. 1 compra para hasta 6 integrantes de la familia.",
                 tier1Name: "Pase Personal de Por Vida",
-                tier1Price: "14,99 €",
+                tier1Price: "Ver precio actual en el App Store",
                 tier1Sub: "Pago único • 1 solo dispositivo",
                 tier1F1: "✅ Moderador de Tono Gentil (CNV)",
                 tier1F2: "✅ Espejo Consciente TCC y Reportes Semanales",
@@ -833,8 +845,8 @@
                 tier1F4: "❌ Sin modo para mayores ni exportación de libros",
                 tier2Badge: "⭐ MEJOR OPCIÓN • EN FAMILIA",
                 tier2Name: "Pase Familiar de Por Vida",
-                tier2Price: "29,99 €",
-                tier2Sub: "Pago único • 6 familiares para siempre (~4,99 € / persona)",
+                tier2Price: "Ver precio actual en el App Store",
+                tier2Sub: "Pago único • Hasta 6 familiares para siempre con En Familia de Apple",
                 tier2F1: "✅ <strong>Compartir en Familia de Apple activado (Hasta 6 personas)</strong>",
                 tier2F2: "✅ <strong>Modo Mayor Acompañado y Asistente de Voz IA</strong>",
                 tier2F3: "✅ <strong>Escudo Antifraude Tri-Shield y Confirmación Matutina</strong>",
@@ -853,10 +865,10 @@
                 pricing: "Piani e Prezzi",
                 privacy: "Privacy",
                 support: "Assistenza",
-                heroBadge: "🔒 100% Sul dispositivo • Zero Cloud • Zero Tracciamento",
+                heroBadge: "🔒 HomeHeart 4.0 • 100 % locale + Hub LAN privato opzionale • Zero Cloud",
                 heroTitle: "Non solo uno strumento<br>Un custode vivo dell'affetto familiare",
                 heroDesc: "La tecnologia non dovrebbe allontanare le famiglie. HomeHeart è un compagno privato che unisce battito delle relazioni, moderazione gentile del tono, raccolta di storie orali e cura degli anziani. Acquisto unico con In Famiglia di Apple.",
-                heroCta: "🍎 Scarica su App Store (Prossimamente)",
+                heroCta: "Scarica HomeHeart 4.0 su App Store",
                 feat1Title: "Legame Familiare (Bond)",
                 feat1Desc: "<strong>Polso della Relazione e CNV</strong>: Promemoria affettuosi per tenersi in contatto e suggerimenti in tempo reale per esprimersi con gentilezza ed empatia.",
                 feat2Title: "Archivio di Vita (Vault)",
@@ -873,7 +885,7 @@
                 priceHeading: "Compra una volta sola, per 3 generazioni",
                 priceSubheading: "Riteniamo che i legami di famiglia non debbano avere un costo mensile. 1 acquisto copre fino a 6 membri della famiglia.",
                 tier1Name: "Pass Personale a Vita",
-                tier1Price: "14,99 €",
+                tier1Price: "Vedi prezzo aggiornato su App Store",
                 tier1Sub: "Pagamento unico • Singolo utente",
                 tier1F1: "✅ Moderatore di Tono Gentile (CNV)",
                 tier1F2: "✅ Specchio della Mente TCC e Report Settimanali",
@@ -881,8 +893,8 @@
                 tier1F4: "❌ Senza modalità anziani né esportazione libro",
                 tier2Badge: "⭐ VALORE MIGLIORE • IN FAMIGLIA",
                 tier2Name: "Pass Famiglia a Vita",
-                tier2Price: "29,99 €",
-                tier2Sub: "Pagamento unico • 6 familiari per sempre (~4,99 € / persona)",
+                tier2Price: "Vedi prezzo aggiornato su App Store",
+                tier2Sub: "Acquisto unico • Fino a 6 familiari per sempre con In Famiglia di Apple",
                 tier2F1: "✅ <strong>In Famiglia di Apple abilitato (Fino a 6 membri)</strong>",
                 tier2F2: "✅ <strong>Modalità Compagno Anziani e Assistente Vocale IA</strong>",
                 tier2F3: "✅ <strong>Scudo Anti-Frode Tri-Shield e Check-in Mattutino</strong>",
@@ -964,6 +976,7 @@
         }
 
         // Initialize language from localStorage or browser preferences
+        document.getElementById("languageSelect").addEventListener("change", (e) => changeLanguage(e.target.value));
         window.addEventListener('DOMContentLoaded', () => {
             const saved = localStorage.getItem('hh_lang');
             if (saved && i18nData[saved]) {
