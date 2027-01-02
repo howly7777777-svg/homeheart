@@ -137,11 +137,11 @@
         </div>
 
         <h1 id="privacy_title">HomeHeart 隱私權政策</h1>
-        <div class="last-updated" id="privacy_updated">生效日期：2026 年 12 月 30 日</div>
+        <div class="last-updated" id="privacy_updated">生效日期：2026 年 12 月 30 日｜更新：2027-01-02</div>
 
         <div class="highlight-box">
             <strong style="color: #FFFFFF;" id="box_title">🌟 核心隱私承諾：</strong><br>
-            <span id="box_content">《HomeHeart 家心》完全基於 Apple Silicon 本機端 AI 架構設計。<strong>我們不擁有任何雲端資料庫伺服器，絕不收集、絕不上傳、絕不轉售您的任何個人、家庭、通話、錄音或日記資料。</strong>唯一的例外是使用者自行選擇配對、位於使用者自己電腦上的選用 VajraHowly Hub；傳送內容會加密，且不會保存。</span>
+            <span id="box_content">《HomeHeart 家心》完全基於 Apple Silicon 本機端 AI 架構設計。<strong>我們不擁有任何雲端資料庫伺服器，絕不收集、絕不上傳、絕不轉售您的任何個人、家庭、通話、錄音或日記資料。</strong>唯一的例外是使用者自行選擇配對、位於使用者自己電腦上的選用 VajraHowly Hub；傳送內容會加密，且不會保存。此外，若您主動以系統分享方式傳送加密照護交接檔（.hhrelay），檔案由 HomeHeart 維持端對端加密，詳見下方說明。</span>
         </div>
 
         <h2 id="sec1_title">1. 資料收集與使用 (Data Collection)</h2>
@@ -158,6 +158,12 @@
             <h2 id="hub_title">選用的 VajraHowly Hub 連線</h2>
             <p id="hub_p1">VajraHowly Hub 連線預設為關閉。若您啟用此功能，防詐檢測所需的可疑截圖文字及家庭照護分析所需的資料（可能包括用藥資料）會傳送至您自己執行 Hub 的電腦。Hub 預設讀取圖片中的文字；若該電腦安裝了本機視覺模型，Hub 也能分析圖片內容。</p>
             <p id="hub_p2">區域網路連線使用 TLS 加密，App 會依配對 QR 碼中的憑證資訊確認連線的是您配對的 Hub。若您另外設定遠端連線，只接受 HTTPS 加密連線。若無法建立符合加密要求的連線，App 不會改以未加密方式傳送，並會改用裝置上的處理功能。Hub 在您自己的電腦上處理這些請求，不保存請求與回覆內容，也不會轉送給開發者或雲端 AI。沒有配對 Hub 時，仍可使用裝置上的功能。</p>
+        </div>
+
+        <div id="handoff_section">
+            <h2 id="handoff_title">雙向加密照護交接檔（.hhrelay）</h2>
+            <p id="handoff_p1">HomeHeart 本身不會上傳任何資料，並持續維持「100% 零雲端隱私」的承諾。若您主動使用照護交接功能，HomeHeart 只會在您的裝置上，以您設定的共用通行密語加密（AES-GCM）您勾選的照護事項與欄位，產生 .hhrelay 檔案。家人回傳進度的檔案也以相同方式加密。</p>
+            <p id="handoff_p2">只有在您自行選擇傳送時，加密檔才會離開您的裝置。若您透過 AirDrop、訊息或郵件傳送，檔案會經過這些 Apple 服務或郵件服務；檔案在傳送過程中始終由 HomeHeart 維持端對端加密，只有持有共用通行密語的人才能讀取內容。HomeHeart 與開發者在傳送過程中都不會看到或收到此檔案，檔案也不會經過開發者的伺服器。</p>
         </div>
 
         <h2 id="sec2_title">2. 麥克風、相機與語音辨識權限 (Permissions)</h2>
@@ -185,9 +191,9 @@
                 backBtn: "← 返回首頁",
                 bottomBackBtn: "← 返回 HomeHeart 首頁",
                 title: "HomeHeart 隱私權政策",
-                updated: "生效日期：2026 年 12 月 30 日",
+                updated: "生效日期：2026 年 12 月 30 日｜更新：2027-01-02",
                 boxTitle: "🌟 核心隱私承諾：",
-                boxContent: "《HomeHeart 家心》完全基於 Apple Silicon 本機端 AI 架構設計。<strong>我們不擁有任何雲端資料庫伺服器，絕不收集、絕不上傳、絕不轉售您的任何個人、家庭、通話、錄音或日記資料。</strong>唯一的例外是使用者自行選擇配對、位於使用者自己電腦上的選用 VajraHowly Hub；傳送內容會加密，且不會保存。",
+                boxContent: "《HomeHeart 家心》完全基於 Apple Silicon 本機端 AI 架構設計。<strong>我們不擁有任何雲端資料庫伺服器，絕不收集、絕不上傳、絕不轉售您的任何個人、家庭、通話、錄音或日記資料。</strong>唯一的例外是使用者自行選擇配對、位於使用者自己電腦上的選用 VajraHowly Hub；傳送內容會加密，且不會保存。此外，若您主動以系統分享方式傳送加密照護交接檔（.hhrelay），檔案由 HomeHeart 維持端對端加密，詳見下方說明。",
                 sec1Title: "1. 資料收集與使用 (Data Collection)",
                 sec1P: "在 App Store 官方隱私權營養標籤中，HomeHeart 認證為 <strong>「未收集任何資料 (Data Not Collected)」</strong>：",
                 sec1List: "<li><strong>家庭成員與聯絡資訊</strong>：僅儲存在您裝置本機的安全儲存區，用於計算聯絡提醒。</li><li><strong>口述歷史錄音與故事</strong>：所有語音轉文字與故事整理 100% 於本機端由 Apple NaturalLanguage 引擎處理，音檔永不離開您的 iPhone/iPad。</li><li><strong>心靈日記與情緒分析</strong>：您的文字與情緒指數完全於本機加密計算，無任何第三方 SDK 介入。</li><li><strong>長輩語音對話</strong>：語音指令由 iOS 本地語音框架解析，絕不上傳外部 AI 伺服器進行訓練。</li><li><strong>機端三維防詐盾分析（文字・AI 擬聲・Deepfake 視訊）</strong>：預設情況下，可疑訊息、AI 擬聲特徵及 Deepfake 視訊會透過本機端 Apple Neural Engine、Apple Vision 及 NaturalLanguage 離線分析。預設情況下，HomeHeart 在您的裝置上處理內容。只有在您主動啟用下方說明的 VajraHowly Hub 連線時，防詐檢測所需的截圖文字及相關照護資料才會加密傳送至您自己的電腦。開發者不會收到這些內容。</li>",
@@ -206,9 +212,9 @@
                 backBtn: "← Back to Home",
                 bottomBackBtn: "← Back to HomeHeart Main Page",
                 title: "HomeHeart Privacy Policy",
-                updated: "Effective Date: December 30, 2026",
+                updated: "Effective Date: December 30, 2026｜Updated: 2027-01-02",
                 boxTitle: "🌟 Core Privacy Pledge:",
-                boxContent: "HomeHeart is designed entirely on Apple Silicon On-Device AI architecture. <strong>We do not own any cloud database servers. We never collect, upload, or sell any of your personal, family, voice, health, or journal data.</strong> The only exception is the optional VajraHowly Hub on the user's own computer, which the user chooses to pair; data sent there is encrypted, and the content is not saved.",
+                boxContent: "HomeHeart is designed entirely on Apple Silicon On-Device AI architecture. <strong>We do not own any cloud database servers. We never collect, upload, or sell any of your personal, family, voice, health, or journal data.</strong> The only exception is the optional VajraHowly Hub on the user's own computer, which the user chooses to pair; data sent there is encrypted, and the content is not saved. Separately, if you choose to send an encrypted care handoff file (.hhrelay) through the system share sheet, HomeHeart keeps that file end-to-end encrypted, as described below.",
                 sec1Title: "1. Data Collection & Usage",
                 sec1P: "On the official Apple App Store Privacy Nutrition Label, HomeHeart is certified as <strong>Data Not Collected</strong>:",
                 sec1List: "<li><strong>Family Members & Contacts</strong>: Stored strictly on your local device to calculate contact frequency reminders.</li><li><strong>Oral History Audio & Stories</strong>: Speech-to-text and story formatting are processed 100% locally by Apple NaturalLanguage. Audio files never leave your device.</li><li><strong>Mindful Mirror Journal</strong>: Your thoughts and emotion scores are calculated with local on-device encryption without any third-party SDKs.</li><li><strong>Senior Voice Navigation</strong>: Processed locally by iOS speech frameworks without uploading to external LLM servers.</li><li><strong>Tri-Shield Anti-Scam Analysis (Text, AI Voice Clones & Deepfake Video)</strong>: By default, suspicious messages, AI synthetic voice patterns, and deepfake videos are analyzed offline on your device using Apple Neural Engine, Apple Vision, and NaturalLanguage. By default, HomeHeart processes content on your device. Only if you enable the optional VajraHowly Hub connection described below are screenshot text used for scam detection and related care information sent encrypted to your own computer. The developer does not receive this content.</li>",
@@ -227,9 +233,9 @@
                 backBtn: "← 返回首页",
                 bottomBackBtn: "← 返回 HomeHeart 首页",
                 title: "HomeHeart 隐私权政策",
-                updated: "生效日期：2026 年 12 月 30 日",
+                updated: "生效日期：2026 年 12 月 30 日｜更新：2027-01-02",
                 boxTitle: "🌟 核心隐私承诺：",
-                boxContent: "《HomeHeart 家心》完全基于 Apple Silicon 本地端 AI 架构设计。<strong>我们不拥有任何云端数据库服务器，绝不收集、绝不上传、绝不转售您的任何个人、家庭、通话、录音或日记数据。</strong>唯一的例外是用户自行选择配对、位于用户自己电脑上的可选 VajraHowly Hub；传送内容会加密，且不会保存。",
+                boxContent: "《HomeHeart 家心》完全基于 Apple Silicon 本地端 AI 架构设计。<strong>我们不拥有任何云端数据库服务器，绝不收集、绝不上传、绝不转售您的任何个人、家庭、通话、录音或日记数据。</strong>唯一的例外是用户自行选择配对、位于用户自己电脑上的可选 VajraHowly Hub；传送内容会加密，且不会保存。此外，若您主动通过系统分享方式发送加密照护交接文件（.hhrelay），文件由 HomeHeart 保持端到端加密，详见下方说明。",
                 sec1Title: "1. 数据收集与使用 (Data Collection)",
                 sec1P: "在 App Store 官方隐私权营养标签中，HomeHeart 认证为 <strong>「未收集任何数据 (Data Not Collected)」</strong>：",
                 sec1List: "<li><strong>家庭成员与联络信息</strong>：仅存储在您设备本地的安全存储区，用于计算联络提醒。</li><li><strong>口述历史录音与故事</strong>：所有语音转文字与故事整理 100% 于本地端处理，音频永不离开您的 iPhone/iPad。</li><li><strong>心灵日记与情绪分析</strong>：文字与情绪指数完全于本地加密计算，无第三方 SDK 介入。</li><li><strong>长辈语音对话</strong>：语音指令由 iOS 本地语音框架解析，绝不上传外部 AI 服务器。</li><li><strong>本地三维防诈盾分析（文本・AI 拟声・Deepfake 视频）</strong>：默认情况下，可疑信息、AI 拟声特征及 Deepfake 视频会通过本地 Apple Neural Engine、Apple Vision 及 NaturalLanguage 离线分析。默认情况下，HomeHeart 在您的设备上处理内容。只有在您主动启用下方说明的 VajraHowly Hub 连接时，防诈检测所需的截图文字及相关照护数据才会加密传送至您自己的电脑。开发者不会收到这些内容。</li>",
@@ -248,9 +254,9 @@
                 backBtn: "← トップに戻る",
                 bottomBackBtn: "← HomeHeart トップページに戻る",
                 title: "HomeHeart プライバシーポリシー",
-                updated: "発効日：2026年12月30日",
+                updated: "発効日：2026年12月30日｜更新日：2027-01-02",
                 boxTitle: "🌟 プライバシーへの誓い：",
-                boxContent: "HomeHeartは、Apple Siliconによる完全なオンデバイスAIとして動作します。<strong>当社はクラウドサーバーを一切保有しておらず、お客様やご家族の個人情報、音声、健康記録、日記データを収集・アップロード・販売することは決してありません。</strong>唯一の例外は、ユーザーが自ら選択してペアリングする、ユーザー自身のコンピューター上の任意のVajraHowly Hubです。送信内容は暗号化され、内容は保存されません。",
+                boxContent: "HomeHeartは、Apple Siliconによる完全なオンデバイスAIとして動作します。<strong>当社はクラウドサーバーを一切保有しておらず、お客様やご家族の個人情報、音声、健康記録、日記データを収集・アップロード・販売することは決してありません。</strong>唯一の例外は、ユーザーが自ら選択してペアリングする、ユーザー自身のコンピューター上の任意のVajraHowly Hubです。送信内容は暗号化され、内容は保存されません。また、お客様ご自身の選択で暗号化された介護引き継ぎファイル（.hhrelay）をシステムの共有機能で送信する場合、そのファイルはHomeHeartによってエンドツーエンドで暗号化されます。詳しくは以下をご覧ください。",
                 sec1Title: "1. データの収集と利用について",
                 sec1P: "App Store公式のプライバシーラベルにおいて、HomeHeartは <strong>「データ未収集 (Data Not Collected)」</strong> として認証されています：",
                 sec1List: "<li><strong>家族情報・連絡先</strong>：連絡リマインダー計算のため、端末内だけに安全に保存されます。</li><li><strong>聞き書き音声と物語</strong>：音声認識と文章整理は100%端末内で処理され、外部に送信されません。</li><li><strong>心の鏡（日記）</strong>：感情分析は端末内で暗号化処理され、第三者SDKは一切含まれません。</li><li><strong>シニア音声操作</strong>：iOSのローカル音声認識を使用し、外部AIへの送信は行いません。</li><li><strong>三次元詐欺検知シールド（テキスト・AI 音声・Deepfake 映像）</strong>：初期設定では、不審なメッセージ、AI 合成音声、Deepfake 動画は、端末内の Apple Neural Engine、Apple Vision、NaturalLanguage でオフライン分析されます。初期設定では、HomeHeart は端末内でコンテンツを処理します。下記の VajraHowly Hub 接続を利用者が有効にした場合にのみ、詐欺検知に使うスクリーンショットの文字と関連する介護情報が、暗号化されて利用者自身のコンピューターに送信されます。開発者がこれらの内容を受け取ることはありません。</li>",
@@ -269,9 +275,9 @@
                 backBtn: "← 홈으로 돌아가기",
                 bottomBackBtn: "← HomeHeart 메인 페이지로 돌아가기",
                 title: "HomeHeart 개인정보 처리방침",
-                updated: "시행일자: 2026년 12월 30일",
+                updated: "시행일자: 2026년 12월 30일｜업데이트: 2027-01-02",
                 boxTitle: "🌟 핵심 개인정보 보호 약속:",
-                boxContent: "HomeHeart는 100% Apple Silicon 온디바이스 AI로 구동됩니다. <strong>당사는 별도의 클라우드 서버를 운영하지 않으며, 사용자의 개인, 가족, 음성, 복약, 일기 데이터를 절대 수집하거나 외부로 전송하지 않습니다.</strong> 유일한 예외는 사용자가 직접 선택하여 페어링하는, 사용자 본인의 컴퓨터에 있는 선택적 VajraHowly Hub입니다. 전송되는 데이터는 암호화되며 내용은 저장되지 않습니다.",
+                boxContent: "HomeHeart는 100% Apple Silicon 온디바이스 AI로 구동됩니다. <strong>당사는 별도의 클라우드 서버를 운영하지 않으며, 사용자의 개인, 가족, 음성, 복약, 일기 데이터를 절대 수집하거나 외부로 전송하지 않습니다.</strong> 유일한 예외는 사용자가 직접 선택하여 페어링하는, 사용자 본인의 컴퓨터에 있는 선택적 VajraHowly Hub입니다. 전송되는 데이터는 암호화되며 내용은 저장되지 않습니다. 별도로, 사용자가 직접 시스템 공유 기능을 통해 암호화된 돌봄 인수인계 파일(.hhrelay)을 보내는 경우 HomeHeart는 해당 파일을 종단 간 암호화 상태로 유지합니다. 자세한 내용은 아래를 참고하세요.",
                 sec1Title: "1. 개인정보 수집 및 이용",
                 sec1P: "Apple App Store 공식 개인정보 영양 라벨에서 HomeHeart는 <strong>「데이터 수집 안 함 (Data Not Collected)」</strong>으로 인증되었습니다:",
                 sec1List: "<li><strong>가족 정보 및 연락처</strong>: 안부 알림 계산을 위해 사용자 기기 내부에만 안전하게 저장됩니다.</li><li><strong>구술 역사 음성 및 기록</strong>: 음성 텍스트 변환과 요약은 기기 내부에서 100% 로컬 처리되며 오디오 파일은 외부로 전송되지 않습니다.</li><li><strong>마음 일기 및 감정 분석</strong>: 외부 SDK 없이 기기 내부에서 안전하게 암호화 분석됩니다.</li><li><strong>어르신 음성 대화</strong>: iOS 로컬 음성 엔진을 사용하며 외부 거대언어모델 서버로 전송되지 않습니다.</li><li><strong>트리플 피싱 안심 분석（문자・AI 음성・딥페이크 영상）</strong>: 기본적으로 의심스러운 메시지, AI 합성 음성 및 딥페이크 영상은 Apple Neural Engine, Apple Vision 및 NaturalLanguage를 통해 기기 내부에서 오프라인으로 분석됩니다. 기본적으로 HomeHeart는 사용자 기기에서 콘텐츠를 처리합니다. 아래에 설명된 VajraHowly Hub 연결을 사용자가 직접 활성화한 경우에만 사기 탐지에 사용되는 스크린샷 텍스트와 관련 돌봄 정보가 암호화되어 사용자 본인의 컴퓨터로 전송됩니다. 개발자는 이러한 내용을 받지 않습니다.</li>",
@@ -290,9 +296,9 @@
                 backBtn: "← Zurück zur Startseite",
                 bottomBackBtn: "← Zurück zur HomeHeart Startseite",
                 title: "HomeHeart Datenschutzerklärung",
-                updated: "Gültig ab: 30. Dezember 2026",
+                updated: "Gültig ab: 30. Dezember 2026｜Aktualisiert: 2027-01-02",
                 boxTitle: "🌟 Zentrales Datenschutzversprechen:",
-                boxContent: "HomeHeart basiert vollständig auf Apple Silicon On-Device KI. <strong>Wir besitzen keine Cloud-Datenbankserver. Wir erheben, übertragen oder verkaufen zu keinem Zeitpunkt persönliche Daten, Familiendaten, Sprachaufzeichnungen, Gesundheitsdaten oder Tagebucheinträge.</strong> Die einzige Ausnahme ist der optionale VajraHowly Hub auf Ihrem eigenen Computer, wenn Sie sich selbst für die Kopplung entscheiden; die übertragenen Daten werden verschlüsselt und die Inhalte nicht gespeichert.",
+                boxContent: "HomeHeart basiert vollständig auf Apple Silicon On-Device KI. <strong>Wir besitzen keine Cloud-Datenbankserver. Wir erheben, übertragen oder verkaufen zu keinem Zeitpunkt persönliche Daten, Familiendaten, Sprachaufzeichnungen, Gesundheitsdaten oder Tagebucheinträge.</strong> Die einzige Ausnahme ist der optionale VajraHowly Hub auf Ihrem eigenen Computer, wenn Sie sich selbst für die Kopplung entscheiden; die übertragenen Daten werden verschlüsselt und die Inhalte nicht gespeichert. Wenn Sie separat und aus eigener Entscheidung eine verschlüsselte Pflege-Übergabedatei (.hhrelay) über die Teilen-Funktion des Systems senden, bleibt diese Datei durch HomeHeart Ende-zu-Ende-verschlüsselt. Einzelheiten finden Sie weiter unten.",
                 sec1Title: "1. Datenerhebung und -verwendung (DSGVO Art. 5(1)(c))",
                 sec1P: "Im offiziellen Apple App Store Datenschutz-Label ist HomeHeart als <strong>„Keine Daten erfasst (Data Not Collected)“</strong> zertifiziert:",
                 sec1List: "<li><strong>Familienmitglieder & Kontakte</strong>: Werden ausschließlich lokal auf Ihrem Gerät gespeichert, um Kontakthäufigkeits-Erinnerungen zu berechnen.</li><li><strong>Audioaufnahmen der Zeitgeschichte & Geschichten</strong>: Spracherkennung und Formatierung erfolgen zu 100% lokal über Apple NaturalLanguage. Audiodateien verlassen Ihr iPhone/iPad niemals.</li><li><strong>Achtsamer Spiegel & Emotionstagebuch</strong>: Ihre Gedanken und Emotionsanalysen werden lokal verschlüsselt ohne Drittanbieter-SDKs verarbeitet.</li><li><strong>Senioren-Sprachsteuerung</strong>: Wird lokal von iOS-Sprachframeworks verarbeitet, ohne Upload an externe LLM-Server.</li><li><strong>Tri-Shield Anti-Betrugs-Analyse (Text, KI-Stimmenklone & Deepfake-Video)</strong>: Standardmäßig werden verdächtige Nachrichten, KI-Stimmenmuster und Deepfake-Videos offline auf Ihrem Gerät mit Apple Neural Engine, Apple Vision und NaturalLanguage analysiert. Standardmäßig verarbeitet HomeHeart Inhalte auf Ihrem Gerät. Nur wenn Sie die unten beschriebene optionale Verbindung zu VajraHowly Hub aktivieren, werden für die Betrugserkennung verwendete Texte aus Screenshots und zugehörige Pflegeinformationen verschlüsselt an Ihren eigenen Computer gesendet. Der Entwickler erhält diese Inhalte nicht.</li>",
@@ -311,9 +317,9 @@
                 backBtn: "← Retour à l'accueil",
                 bottomBackBtn: "← Retour à la page d'accueil HomeHeart",
                 title: "Politique de Confidentialité HomeHeart",
-                updated: "Date d'effet : 30 décembre 2026",
+                updated: "Date d'effet : 30 décembre 2026｜Mise à jour : 2027-01-02",
                 boxTitle: "🌟 Engagement Fondamental de Confidentialité :",
-                boxContent: "HomeHeart est entièrement conçu sur l'architecture IA sur l'appareil Apple Silicon. <strong>Nous ne possédons aucun serveur cloud. Nous ne collectons, ne téléchargeons ni ne revendons jamais vos données personnelles, familiales, vocales, médicales ou intimes.</strong> La seule exception est le VajraHowly Hub facultatif installé sur l'ordinateur de l'utilisateur, que celui-ci choisit d'associer ; les données transmises sont chiffrées et leur contenu n'est pas enregistré.",
+                boxContent: "HomeHeart est entièrement conçu sur l'architecture IA sur l'appareil Apple Silicon. <strong>Nous ne possédons aucun serveur cloud. Nous ne collectons, ne téléchargeons ni ne revendons jamais vos données personnelles, familiales, vocales, médicales ou intimes.</strong> La seule exception est le VajraHowly Hub facultatif installé sur l'ordinateur de l'utilisateur, que celui-ci choisit d'associer ; les données transmises sont chiffrées et leur contenu n'est pas enregistré. Par ailleurs, si vous choisissez d'envoyer un fichier chiffré de relais de soins (.hhrelay) via la fonction de partage du système, ce fichier reste chiffré de bout en bout par HomeHeart, comme indiqué ci-dessous.",
                 sec1Title: "1. Collecte et Utilisation des Données (RGPD Art. 5(1)(c))",
                 sec1P: "Sur l'étiquette nutritionnelle de confidentialité de l'App Store, HomeHeart est certifié <strong>« Données non collectées (Data Not Collected) »</strong> :",
                 sec1List: "<li><strong>Membres de la famille & Contacts</strong> : Stockés exclusivement en local pour calculer les rappels de prise de contact.</li><li><strong>Enregistrements de récits de vie & Histoires</strong> : La reconnaissance vocale et la mise en page sont traitées à 100% en local par Apple NaturalLanguage. Les fichiers audio ne quittent jamais votre appareil.</li><li><strong>Journal Miroir Intérieur</strong> : Vos pensées et émotions sont analysées avec chiffrement local sans aucun SDK tiers.</li><li><strong>Navigation vocale aînés</strong> : Traitée localement par les frameworks vocaux d'iOS sans transfert vers des serveurs d'IA externes.</li><li><strong>Analyse Anti-Fraude Tri-Shield (Texte, Clones de Voix IA & Vidéo Deepfake)</strong> : Par défaut, les messages suspects, les voix synthétiques générées par IA et les vidéos deepfake sont analysés hors ligne sur votre appareil avec Apple Neural Engine, Apple Vision et NaturalLanguage. Par défaut, HomeHeart traite les contenus sur votre appareil. Ce n'est que si vous activez la connexion facultative à VajraHowly Hub décrite ci-dessous que le texte des captures d'écran utilisé pour détecter les arnaques et les informations de prise en charge associées sont envoyés de manière chiffrée à votre propre ordinateur. Le développeur ne reçoit pas ces contenus.</li>",
@@ -332,9 +338,9 @@
                 backBtn: "← Volver al inicio",
                 bottomBackBtn: "← Volver a la página principal de HomeHeart",
                 title: "Política de Privacidad de HomeHeart",
-                updated: "Fecha de vigencia: 30 de diciembre de 2026",
+                updated: "Fecha de vigencia: 30 de diciembre de 2026｜Actualizado: 2027-01-02",
                 boxTitle: "🌟 Compromiso Esencial de Privacidad:",
-                boxContent: "HomeHeart está diseñado íntegramente sobre la arquitectura de IA en el dispositivo de Apple Silicon. <strong>No poseemos servidores en la nube. Nunca recopilamos, subimos ni vendemos datos personales, familiares, de voz, de salud o de su diario.</strong> La única excepción es el VajraHowly Hub opcional en el propio ordenador del usuario, que este decide vincular; los datos enviados están cifrados y su contenido no se guarda.",
+                boxContent: "HomeHeart está diseñado íntegramente sobre la arquitectura de IA en el dispositivo de Apple Silicon. <strong>No poseemos servidores en la nube. Nunca recopilamos, subimos ni vendemos datos personales, familiares, de voz, de salud o de su diario.</strong> La única excepción es el VajraHowly Hub opcional en el propio ordenador del usuario, que este decide vincular; los datos enviados están cifrados y su contenido no se guarda. Además, si decide enviar un archivo cifrado de traspaso de cuidados (.hhrelay) mediante la función de compartir del sistema, HomeHeart mantiene ese archivo cifrado de extremo a extremo, como se describe a continuación.",
                 sec1Title: "1. Recopilación y Uso de Datos (RGPD Art. 5(1)(c))",
                 sec1P: "En la etiqueta oficial de privacidad de App Store, HomeHeart cuenta con la certificación <strong>«Datos no recopilados (Data Not Collected)»</strong>:",
                 sec1List: "<li><strong>Familiares y contactos</strong>: Almacenados exclusivamente de forma local para calcular recordatorios de contacto afectuoso.</li><li><strong>Grabaciones de memoria oral e historias</strong>: El procesamiento de voz a texto y formato de historias se realiza 100% en local mediante Apple NaturalLanguage. Los audios nunca salen del dispositivo.</li><li><strong>Espejo Consciente y diario emocional</strong>: Cifrado y análisis local sin SDKs de terceros.</li><li><strong>Asistente de voz para mayores</strong>: Procesado localmente con las herramientas de iOS sin transferirse a servidores LLM externos.</li><li><strong>Análisis Antifraude Tri-Shield (Texto, Clones de Voz IA y Video Deepfake)</strong>: De forma predeterminada, los mensajes sospechosos, las voces sintéticas generadas por IA y los videos deepfake se analizan sin conexión en su dispositivo con Apple Neural Engine, Apple Vision y NaturalLanguage. De forma predeterminada, HomeHeart procesa el contenido en su dispositivo. Solo si activa la conexión opcional a VajraHowly Hub descrita a continuación, el texto de las capturas de pantalla utilizado para detectar estafas y la información de cuidado relacionada se envían cifrados a su propio ordenador. El desarrollador no recibe este contenido.</li>",
@@ -353,9 +359,9 @@
                 backBtn: "← Torna alla Home",
                 bottomBackBtn: "← Torna alla pagina iniziale di HomeHeart",
                 title: "Informativa sulla Privacy di HomeHeart",
-                updated: "Data di efficacia: 30 dicembre 2026",
+                updated: "Data di efficacia: 30 dicembre 2026｜Aggiornato: 2027-01-02",
                 boxTitle: "🌟 Impegno Fondamentale per la Privacy:",
-                boxContent: "HomeHeart è sviluppato interamente sull'architettura IA sul dispositivo di Apple Silicon. <strong>Non possediamo alcun server cloud. Non raccogliamo, trasmettiamo né rivendiamo dati personali, familiari, vocali, sanitari o del diario.</strong> L'unica eccezione è il VajraHowly Hub facoltativo sul computer dell'utente, che l'utente sceglie di associare; i dati trasmessi sono crittografati e il contenuto non viene salvato.",
+                boxContent: "HomeHeart è sviluppato interamente sull'architettura IA sul dispositivo di Apple Silicon. <strong>Non possediamo alcun server cloud. Non raccogliamo, trasmettiamo né rivendiamo dati personali, familiari, vocali, sanitari o del diario.</strong> L'unica eccezione è il VajraHowly Hub facoltativo sul computer dell'utente, che l'utente sceglie di associare; i dati trasmessi sono crittografati e il contenuto non viene salvato. Inoltre, se scegli di inviare un file cifrato di passaggio delle cure (.hhrelay) tramite la funzione di condivisione del sistema, HomeHeart mantiene quel file cifrato end-to-end, come descritto di seguito.",
                 sec1Title: "1. Raccolta e Utilizzo dei Dati (GDPR Art. 5(1)(c))",
                 sec1P: "Nell'etichetta nutrizionale sulla privacy di App Store, HomeHeart è certificato come <strong>«Dati non raccolti (Data Not Collected)»</strong>:",
                 sec1List: "<li><strong>Membri della famiglia e contatti</strong>: Memorizzati esclusivamente in locale sul dispositivo per il calcolo della frequenza dei contatti.</li><li><strong>Registrazioni di storie orali e memorie</strong>: La trascrizione vocale e l'impaginazione sono elaborate al 100% in locale tramite Apple NaturalLanguage. I file audio non lasciano mai il dispositivo.</li><li><strong>Specchio della Mente e riflessione emotiva</strong>: Analisi crittografata in locale senza SDK di terze parti.</li><li><strong>Navigazione vocale per anziani</strong>: Gestita localmente dai framework iOS senza invio a server LLM esterni.</li><li><strong>Scudo Anti-Frode Tri-Shield (Testo, Cloni Vocali IA e Video Deepfake)</strong>: Per impostazione predefinita, i messaggi sospetti, le voci sintetiche generate dall'IA e i video deepfake vengono analizzati offline sul dispositivo con Apple Neural Engine, Apple Vision e NaturalLanguage. Per impostazione predefinita, HomeHeart elabora i contenuti sul dispositivo. Solo se si attiva la connessione facoltativa a VajraHowly Hub descritta di seguito, il testo degli screenshot utilizzato per rilevare le truffe e le relative informazioni assistenziali vengono inviati in forma crittografata al proprio computer. Lo sviluppatore non riceve questi contenuti.</li>",
@@ -440,6 +446,58 @@
             document.getElementById('hub_title').innerText = hubTexts[hubLang][0];
             document.getElementById('hub_p1').innerText = hubTexts[hubLang][1];
             document.getElementById('hub_p2').innerText = hubTexts[hubLang][2];
+
+            const handoffTexts = {
+                "zh-Hant": [
+                                "雙向加密照護交接檔（.hhrelay）",
+                                "HomeHeart 本身不會上傳任何資料，並持續維持「100% 零雲端隱私」的承諾。若您主動使用照護交接功能，HomeHeart 只會在您的裝置上，以您設定的共用通行密語加密（AES-GCM）您勾選的照護事項與欄位，產生 .hhrelay 檔案。家人回傳進度的檔案也以相同方式加密。",
+                                "只有在您自行選擇傳送時，加密檔才會離開您的裝置。若您透過 AirDrop、訊息或郵件傳送，檔案會經過這些 Apple 服務或郵件服務；檔案在傳送過程中始終由 HomeHeart 維持端對端加密，只有持有共用通行密語的人才能讀取內容。HomeHeart 與開發者在傳送過程中都不會看到或收到此檔案，檔案也不會經過開發者的伺服器。"
+                ],
+                "en": [
+                                "Two-Way Encrypted Care Handoff Files (.hhrelay)",
+                                "HomeHeart itself uploads nothing and continues to keep its 100% zero-cloud promise. If you choose to use the care handoff feature, HomeHeart encrypts only the care items and fields you select, on your device, using a shared passphrase you set (AES-GCM), and creates an .hhrelay file. Progress files sent back by family members are encrypted in the same way.",
+                                "The encrypted file leaves your device only if you choose to send it. If you send it via AirDrop, Messages, or Mail, the file passes through those Apple or mail services. The file remains end-to-end encrypted by HomeHeart throughout transit, and only someone with the shared passphrase can read its contents. Neither HomeHeart nor the developer sees or receives the file in transit, and it never passes through developer servers."
+                ],
+                "zh-Hans": [
+                                "双向加密照护交接文件（.hhrelay）",
+                                "HomeHeart 本身不会上传任何数据，并继续维持「100% 零云端隐私」的承诺。若您主动使用照护交接功能，HomeHeart 只会在您的设备上，用您设置的共享通行密语加密（AES-GCM）您勾选的照护事项与字段，生成 .hhrelay 文件。家人回传进度的文件也以相同方式加密。",
+                                "只有在您自行选择发送时，加密文件才会离开您的设备。若您通过隔空投送（AirDrop）、信息或邮件发送，文件会经过这些 Apple 服务或邮件服务；文件在传输过程中始终由 HomeHeart 保持端到端加密，只有持有共享通行密语的人才能读取内容。HomeHeart 与开发者在传输过程中都不会看到或收到此文件，文件也不会经过开发者的服务器。"
+                ],
+                "ja": [
+                                "双方向・暗号化介護引き継ぎファイル（.hhrelay）",
+                                "HomeHeart自体はデータを一切アップロードせず、引き続き100%ゼロクラウドの方針を守ります。介護引き継ぎ機能を利用する場合、HomeHeartはお客様が選択した介護項目とフィールドのみを、端末内でお客様が設定した共通パスフレーズにより暗号化（AES-GCM）し、.hhrelayファイルを作成します。ご家族が進捗を返信するファイルも同じ方法で暗号化されます。",
+                                "暗号化ファイルが端末の外に出るのは、お客様ご自身が送信を選んだ場合のみです。AirDrop、メッセージ、またはメールで送信した場合、ファイルはこれらのAppleのサービスやメールサービスを経由します。送信中もファイルはHomeHeartによってエンドツーエンドで暗号化されたままで、内容を読めるのは共通パスフレーズを知る人だけです。送信中のファイルをHomeHeartや開発者が閲覧・受信することはなく、開発者のサーバーを経由することもありません。"
+                ],
+                "ko": [
+                                "양방향 암호화 돌봄 인수인계 파일(.hhrelay)",
+                                "HomeHeart 자체는 어떠한 데이터도 업로드하지 않으며, 앞으로도 100% 제로 클라우드 원칙을 지킵니다. 돌봄 인수인계 기능을 사용하기로 선택하면 HomeHeart는 사용자가 선택한 돌봄 항목과 필드만 사용자의 기기에서 설정한 공유 암호로 암호화(AES-GCM)하여 .hhrelay 파일을 만듭니다. 가족이 진행 상황을 회신하는 파일도 같은 방식으로 암호화됩니다.",
+                                "암호화된 파일은 사용자가 직접 보내기로 선택한 경우에만 기기 밖으로 나갑니다. AirDrop, 메시지 또는 메일로 보내면 파일은 해당 Apple 서비스나 메일 서비스를 거쳐 전달됩니다. 전송 중에도 파일은 HomeHeart에 의해 종단 간 암호화 상태로 유지되며, 공유 암호를 아는 사람만 내용을 읽을 수 있습니다. HomeHeart와 개발자는 전송 중인 파일을 보거나 수신하지 않으며, 파일은 개발자의 서버를 거치지 않습니다."
+                ],
+                "de": [
+                                "Verschlüsselte Pflege-Übergabedateien in beide Richtungen (.hhrelay)",
+                                "HomeHeart selbst lädt keine Daten hoch und hält weiterhin an seinem Versprechen fest, zu 100 % ohne Cloud zu arbeiten. Wenn Sie die Pflegeübergabe nutzen, verschlüsselt HomeHeart auf Ihrem Gerät ausschließlich die von Ihnen ausgewählten Aufgaben und Felder mit einer von Ihnen festgelegten gemeinsamen Passphrase (AES-GCM) und erstellt eine .hhrelay-Datei. Fortschrittsdateien, die Familienmitglieder zurücksenden, werden auf dieselbe Weise verschlüsselt.",
+                                "Die verschlüsselte Datei verlässt Ihr Gerät nur, wenn Sie sich entscheiden, sie zu senden. Wenn Sie sie über AirDrop, Nachrichten oder Mail senden, wird die Datei über diese Apple- oder E-Mail-Dienste übertragen. Sie bleibt während der gesamten Übertragung durch HomeHeart Ende-zu-Ende-verschlüsselt, und nur Personen mit der gemeinsamen Passphrase können den Inhalt lesen. Weder HomeHeart noch der Entwickler sieht oder empfängt die Datei während der Übertragung; sie wird nicht über Server des Entwicklers übertragen."
+                ],
+                "fr": [
+                                "Fichiers chiffrés de relais de soins dans les deux sens (.hhrelay)",
+                                "HomeHeart ne téléverse lui-même aucune donnée et maintient son engagement de fonctionner à 100 % sans cloud. Si vous choisissez d'utiliser le relais de soins, HomeHeart chiffre sur votre appareil uniquement les tâches et les champs que vous sélectionnez, à l'aide d'une phrase secrète partagée que vous définissez (AES-GCM), et crée un fichier .hhrelay. Les fichiers de progression renvoyés par vos proches sont chiffrés de la même manière.",
+                                "Le fichier chiffré ne quitte votre appareil que si vous choisissez de l'envoyer. Si vous l'envoyez par AirDrop, Messages ou Mail, il transite par ces services Apple ou par le service de messagerie. Le fichier reste chiffré de bout en bout par HomeHeart pendant toute la transmission, et seule une personne disposant de la phrase secrète partagée peut en lire le contenu. Ni HomeHeart ni le développeur ne voient ni ne reçoivent le fichier pendant la transmission, et celui-ci ne passe jamais par les serveurs du développeur."
+                ],
+                "es": [
+                                "Archivos cifrados de traspaso de cuidados en ambos sentidos (.hhrelay)",
+                                "HomeHeart no sube por sí mismo ningún dato y mantiene su compromiso de funcionar 100 % sin nube. Si decide usar la función de traspaso de cuidados, HomeHeart cifra en su dispositivo únicamente las tareas y los campos que usted seleccione, mediante una frase secreta compartida que usted define (AES-GCM), y crea un archivo .hhrelay. Los archivos de progreso que devuelven sus familiares se cifran de la misma manera.",
+                                "El archivo cifrado solo sale de su dispositivo si usted decide enviarlo. Si lo envía por AirDrop, Mensajes o Mail, el archivo pasa por esos servicios de Apple o de correo electrónico. Durante toda la transmisión, el archivo permanece cifrado de extremo a extremo por HomeHeart, y solo quien tenga la frase secreta compartida puede leer su contenido. Ni HomeHeart ni el desarrollador ven o reciben el archivo durante la transmisión, y este nunca pasa por servidores del desarrollador."
+                ],
+                "it": [
+                                "File cifrati di passaggio delle cure in entrambe le direzioni (.hhrelay)",
+                                "HomeHeart non carica autonomamente alcun dato e mantiene il suo impegno a funzionare al 100% senza cloud. Se scegli di usare la funzione di passaggio delle cure, HomeHeart cifra sul tuo dispositivo solo le attività e i campi che selezioni, usando una passphrase condivisa impostata da te (AES-GCM), e crea un file .hhrelay. Anche i file di aggiornamento restituiti dai familiari vengono cifrati allo stesso modo.",
+                                "Il file cifrato lascia il tuo dispositivo solo se scegli di inviarlo. Se lo invii tramite AirDrop, Messaggi o Mail, il file passa attraverso questi servizi Apple o servizi di posta elettronica. Durante tutta la trasmissione il file rimane cifrato end-to-end da HomeHeart e solo chi conosce la passphrase condivisa può leggerne il contenuto. Né HomeHeart né lo sviluppatore vedono o ricevono il file durante la trasmissione, e il file non passa mai attraverso i server dello sviluppatore."
+                ]
+};
+            const handoffText = handoffTexts[lang] || handoffTexts['zh-Hant'];
+            document.getElementById('handoff_title').innerText = handoffText[0];
+            document.getElementById('handoff_p1').innerText = handoffText[1];
+            document.getElementById('handoff_p2').innerText = handoffText[2];
 
             document.getElementById('sec2_title').innerText = data.sec2Title;
             document.getElementById('sec2_p').innerText = data.sec2P;
